@@ -4,65 +4,84 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Germinating_Art</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Poppins', sans-serif;
       margin: 0;
       padding: 0;
-      background: #f4f4f4;
+      background: #f9f9f9;
+      color: #333;
     }
 
+    /* Header Section */
     header {
-      padding: 20px;
-      background: #004466;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #004466, #007799);
       color: white;
       text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
     }
 
     header img {
       width: 120px;
       display: block;
-      margin: 0 auto 10px;
+      margin: 0 auto 15px;
     }
 
     header h1 {
-      font-size: 40px;
+      font-size: 42px;
       margin: 10px 0;
+      font-weight: 600;
     }
 
     header h2 {
       font-size: 18px;
-      font-weight: normal;
+      font-weight: 400;
       margin: 0;
     }
 
+    /* Social Links */
     .social {
-      margin-top: 15px;
+      margin-top: 20px;
     }
 
     .social a {
-      margin: 0 10px;
+      margin: 0 12px;
       display: inline-block;
+      transition: transform 0.3s;
+    }
+
+    .social a:hover {
+      transform: scale(1.2);
     }
 
     .social img {
-      width: 40px;
-      height: 40px;
+      width: 36px;
+      height: 36px;
     }
 
+    /* Gallery Grid */
     .gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 15px;
-      padding: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 30px;
     }
 
     .gallery figure {
       background: white;
-      border-radius: 10px;
+      border-radius: 12px;
       overflow: hidden;
       text-align: center;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery figure:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
     }
 
     .gallery img {
@@ -72,7 +91,35 @@
     }
 
     .gallery figcaption {
-      padding: 10px;
+      padding: 12px;
+      font-size: 15px;
+    }
+
+    /* Price Styling */
+    .price-old {
+      color: #cc0000;
+      text-decoration: line-through;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+
+    .price-new {
+      color: #008800;
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    /* Footer */
+    footer {
+      background: #004466;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px 0;
       font-size: 14px;
     }
 
@@ -85,94 +132,112 @@
         font-size: 14px;
       }
       .social img {
-        width: 30px;
-        height: 30px;
+        width: 28px;
+        height: 28px;
       }
     }
   </style>
 </head>
 <body>
+  <!-- Header -->
   <header>
     <img src="logo.png" alt="Company Logo">
     <h1>Germinating_Art</h1>
     <h2>by Sumeet Pachkate</h2>
 
     <div class="social">
-      <a href="https://instagram.com/yourpage" target="_blank">
+      <a href="https://instagram.com/germinatingart" target="_blank">
         <img src="instagram.png" alt="Instagram">
       </a>
-      <a href="https://facebook.com/yourpage" target="_blank">
+      <a href="https://facebook.com/germinatingart" target="_blank">
         <img src="facebook.png" alt="Facebook">
       </a>
-      <a href="https://wa.me/yourwhatsappnumber" target="_blank">
+      <a href="https://wa.me/919876543210" target="_blank">
         <img src="whatsapp.png" alt="WhatsApp">
       </a>
     </div>
   </header>
 
+  <!-- Gallery -->
   <main>
     <section class="gallery">
       <figure>
-          <img src="img1.jpeg" alt="Image 1">
-        <figcaption>Rs 13999 but on Sale Discounted Rate is 11999 </figcaption>
+        <img src="img1.jpeg" alt="Image 1">
+        <figcaption>Dimension 24x36 inches <span class="price-old">₹15,999</span><span class="price-new">₹13,999</span></figcaption>
       </figure>
       <figure>
         <img src="img2.jpeg" alt="Image 2">
-        <figcaption>Rs 11999 on Sale 9999 </figcaption>
+        <figcaption>Dimension 22x30 inches <span class="price-old">₹11,999</span><span class="price-new">₹9,999</span></figcaption>
       </figure>
       <figure>
         <img src="img3.jpeg" alt="Image 3">
-        <figcaption>Sold at 11999</figcaption>
+        <figcaption>Wall Art Sold at <span class="price-new">₹11,999</span></figcaption>
       </figure>
       <figure>
         <img src="img4.jpeg" alt="Image 4">
-        <figcaption>Sold at 11999</figcaption>
+        <figcaption>24x50 inches <b>Sold Out</b></figcaption>
       </figure>
       <figure>
         <img src="img5.jpeg" alt="Image 5">
-        <figcaption>Rs 11999 but on Sale Discounted Rate is 9999</figcaption>
+        <figcaption>22x30 <span class="price-old">₹15,999</span><span class="price-new">₹13,999</span></figcaption>
       </figure>
       <figure>
         <img src="img6.jpeg" alt="Image 6">
-        <figcaption>Rs 11999 but on Sale Discounted Rate is 9999</figcaption>
+        <figcaption>22x30 inches <span class="price-old">₹13,999</span><span class="price-new">₹11,999</span></figcaption>
       </figure>
       <figure>
         <img src="img7.jpeg" alt="Image 7">
-        <figcaption>Rs 16999 but on Sale Discounted Rate is 13999</figcaption>
+        <figcaption>Sivaji Maharaj 30x48 <span class="price-old">₹16,999</span><span class="price-new">₹14,999</span></figcaption>
       </figure>
       <figure>
         <img src="img8.jpeg" alt="Image 8">
-        <figcaption>Rs 31999 but on Sale Discounted Rate is 29999</figcaption>
+        <figcaption>Kanhaniya <b>Sold Out</b></figcaption>
       </figure>
       <figure>
         <img src="img9.jpeg" alt="Image 9">
-        <figcaption>Rs 14999 but on Sale Discounted Rate is 19999</figcaption>
+        <figcaption>Sivaji Maharaj 30x48 <span class="price-old">₹16,999</span><span class="price-new">₹14,999</span></figcaption>
       </figure>
       <figure>
         <img src="img10.jpeg" alt="Image 10">
-        <figcaption>Sold at 11999</figcaption>
+        <figcaption>WallArt 24x50 inches <b>Sold Out</b></figcaption>
       </figure>
       <figure>
         <img src="img11.jpeg" alt="Image 11">
-        <figcaption>Sold at 11999</figcaption>
+        <figcaption>Sold at <span class="price-new">₹11,999</span></figcaption>
       </figure>
       <figure>
         <img src="img12.jpeg" alt="Image 12">
-        <figcaption>Rs 13999 but on Sale Discounted Rate is 11999 </figcaption>
+        <figcaption>Dimension 24x36 inches <span class="price-old">₹15,999</span><span class="price-new">₹13,999</span></figcaption>
       </figure>
       <figure>
         <img src="img13.jpeg" alt="Image 13">
-        <figcaption>Rs 31999 but on Sale Discounted Rate is 29999</figcaption>
+        <figcaption>Kanhaniya <b>Sold Out</b></figcaption>
       </figure>
       <figure>
         <img src="img14.jpeg" alt="Image 14">
-        <figcaption>Rs 11999 but on Sale Discounted Rate is 9999</figcaption>
+        <figcaption>22x30 <span class="price-old">₹15,999</span><span class="price-new">₹13,999</span></figcaption>
       </figure>
       <figure>
         <img src="img15.jpeg" alt="Image 15">
-        <figcaption>Rs 31999 but on Sale Discounted Rate is 29999</figcaption>
+        <figcaption>Kanhaniya <b>Sold Out</b></figcaption>
       </figure>
     </section>
   </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Germinating_Art | All Rights Reserved</p>
+    <div class="social">
+      <a href="https://instagram.com/germinatingart" target="_blank">
+        <img src="instagram.png" alt="Instagram">
+      </a>
+      <a href="https://facebook.com/germinatingart" target="_blank">
+        <img src="facebook.png" alt="Facebook">
+      </a>
+      <a href="https://wa.me/919876543210" target="_blank">
+        <img src="whatsapp.png" alt="WhatsApp">
+      </a>
+    </div>
+  </footer>
 </body>
 </html>
